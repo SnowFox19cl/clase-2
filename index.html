@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/Styles.css">
+    <title>Formulario</title>
+</head>
+<body>
+    <header>
+        <h1>formulario</h1>
+        <p>Esto es un subtexto</p>
+    </header>
+    <main class="contenedor">
+        <section>
+            <h2>Datos</h2>
+
+            <form action="#" method="get">
+            <div>
+                <label for="nombre">Ingrese tu nombre</label>
+                <input type="text" name="TxtNombre" >
+            </div>
+
+
+            <div>
+                <label for="password">Ingresa tu password</label>
+                <input type="password" name="Txtpassword">
+            </div>
+
+            <div>
+                <label for="fecha">Ingresa tu fecha</label>
+                <input type="date" name="Txtdate">
+            </div>
+            
+            <div>
+                <label for="color">Ingresa tu color favorito</label>
+                <input type="color" name ="Txtcolor">
+            </div>
+
+            <div>
+                <label for="file">Selecciona tu archivo</label>
+                <input type="file" name = "txtFile">
+            </div>
+
+            <div>
+                <label for="ciudad">Selecciona tu ciudad</label>
+                <select name="ciudad">
+                    <option value="op1">Rancagua</option>
+                    <option value="op2">Graneros</option>
+                    <option value="op2">Codegua</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="interes">Ingresa su interes</label>
+                <p>intereses</p>
+                <label><input type="checkbox" name="intereses" value="Valorant">Valorant</label>
+                <label><input type="checkbox" name="intereses" value="Minecraft">Minecraft</label>
+                <label><input type="checkbox" name="intereses" value="Otro">Otro</label>
+
+
+            </div>
+            <div>
+                <label for="genero">Ingresa su genero</label>
+                <p>intereses</p>
+                <label><input type="radio" name="genero" value="F">F</label>
+                <label><input type="radio" name="genero" value="M">M</label>
+                <label><input type="radio" name="genero" value="O">O</label>
+
+
+            </div>
+        
+            <div>
+                <button type="submit">Enviar</button>
+            </div>
+
+            </form>
+        </section>
+    </main>
+</body>
+</html>
